@@ -1,12 +1,10 @@
-# Focus-Forge-
-A Python study planner with a timer, task manager, daily planner, and progress tracker.
-# FocusForge – Study Planner
+ FocusForge – Study Planner
 
-**Focus Better. Plan Smarter. Achieve More.**
+Focus Better. Plan Smarter. Achieve More.
 
 FocusForge is a Python-based desktop study planner designed to help students organize their daily routines, manage tasks, stay focused, and track their study progress.
 
-## ✨ Features
+#Features
 
 - **Pomodoro Timer:** Focus and break sessions to support productive studying.
 - **Task Manager:** Add, complete, and delete study tasks.
@@ -14,13 +12,13 @@ FocusForge is a Python-based desktop study planner designed to help students org
 - **Study Progress:** Track total study time and completed focus sessions.
 - **Data Storage:** Save tasks, activities, and study progress locally using JSON files.
 
-## 🛠️ Technologies Used
+ Technologies Used
 
 - Python
 - Tkinter – Graphical User Interface
 - JSON – Local Data Storage
 
-## 📁 Project Structure
+ Project Structure
 
 ```text
 FocusForge/
@@ -35,15 +33,15 @@ FocusForge/
 └── README.md
 ```
 
-## 🚀 Getting Started
+ Getting Started
 
-### Requirements
+Requirements
 
 - Python 3 installed
 - Windows, macOS, or Linux
 - Tkinter (usually included with standard Python installations)
 
-### Installation
+ Installation
 
 1. Clone the repository:
 
@@ -63,6 +61,17 @@ cd FocusForge
 python main.py
 ```
 
-## 💾 Data Storage
+# Data Storage
 
-FocusForge uses a local JSON file named `focusforge_data.json` to
+FocusForge uses a local JSON file named `focusforge_data.json` to store:
+
+- Study tasks
+- Daily activities
+- Total study minutes
+- Completed focus sessions
+
+Your data is saved locally on your device.
+
+## Project Goal
+
+The main goal of FocusForge is to make studying more organized and productive by bringing essential study management tools into one simple
